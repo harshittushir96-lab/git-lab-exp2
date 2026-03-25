@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 GitHub practice experiment
 This is Experiment 2 GitHub practice file.
 Done.
+=======
+This is Experiment 2
+>>>>>>> f7bc37b (First commit)
